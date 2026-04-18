@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "period": "March 2024",
+    "period_start": "2024-03-01",
+    "period_end": "2024-03-31",
+    "benchmarks": {
+      "rph": 120,
+      "ppv_cvr": 0.25,
+      "rebill_rate": 0.80,
+      "click_to_sub": 0.015,
+      "rev_per_click": 0.65
+    }
+  },
+
+  "models": [
+    {
+      "id": "mdl_001",
+      "name": "Aria",
+      "status": "active",
+      "platform": "OnlyFans",
+      "niche": "fitness",
+      "sub_price": 9.99,
+      "agency_split": 25,
+      "joined": "2023-06-15",
+      "avatar_initials": "AR"
+    },
+    {
+      "id": "mdl_002",
+      "name": "Nova",
+      "status": "active",
+      "platform": "OnlyFans",
+      "niche": "lifestyle",
+      "sub_price": 14.99,
+      "agency_split": 25,
+      "joined": "2023-09-01",
+      "avatar_initials": "NV"
+    },
+    {
+      "id": "mdl_003",
+      "name": "Jade",
+      "status": "active",
+      "platform": "OnlyFans",
+      "niche": "cosplay",
+      "sub_price": 9.99,
+      "agency_split": 20,
+      "joined": "2023-11-20",
+      "avatar_initials": "JD"
+    },
+    {
+      "id": "mdl_004",
+      "name": "Skye",
+      "status": "paused",
+      "platform": "OnlyFans",
+      "niche": "travel",
+      "sub_price": 7.99,
+      "agency_split": 20,
+      "joined": "2024-01-10",
+      "avatar_initials": "SK"
+    },
+    {
+      "id": "mdl_005",
+      "name": "Luna",
+      "status": "active",
+      "platform": "Fansly",
+      "niche": "gaming",
+      "sub_price": 9.99,
+      "agency_split": 30,
+      "joined": "2024-03-05",
+      "avatar_initials": "LN"
+    }
+  ],
+
+  "model_metrics": [
+    {
+      "model_id": "mdl_001",
+      "gross_revenue": 14820,
+      "sub_revenue": 5370,
+      "ppv_revenue": 6080,
+      "tips_revenue": 3370,
+      "new_subs": 48,
+      "expired_subs": 14,
+      "active_subs": 538,
+      "rebill_count": 164,
+      "rebill_attempts": 186,
+      "ppv_sent": 420,
+      "ppv_purchased": 135,
+      "prev_revenue": 12840
+    },
+    {
+      "model_id": "mdl_002",
+      "gross_revenue": 11240,
+      "sub_revenue": 6180,
+      "ppv_revenue": 3840,
+      "tips_revenue": 1220,
+      "new_subs": 30,
+      "expired_subs": 11,
+      "active_subs": 412,
+      "rebill_count": 158,
+      "rebill_attempts": 173,
+      "ppv_sent": 310,
+      "ppv_purchased": 88,
+      "prev_revenue": 10100
+    },
+    {
+      "model_id": "mdl_003",
+      "gross_revenue": 9660,
+      "sub_revenue": 3610,
+      "ppv_revenue": 4200,
+      "tips_revenue": 1850,
+      "new_subs": 22,
+      "expired_subs": 9,
+      "active_subs": 361,
+      "rebill_count": 142,
+      "rebill_attempts": 168,
+      "ppv_sent": 360,
+      "ppv_purchased": 131,
+      "prev_revenue": 8420
+    },
+    {
+      "model_id": "mdl_004",
+      "gross_revenue": 7380,
+      "sub_revenue": 2350,
+      "ppv_revenue": 3280,
+      "tips_revenue": 1750,
+      "new_subs": 10,
+      "expired_subs": 14,
+      "active_subs": 294,
+      "rebill_count": 121,
+      "rebill_attempts": 153,
+      "ppv_sent": 290,
+      "ppv_purchased": 72,
+      "prev_revenue": 7600
+    },
+    {
+      "model_id": "mdl_005",
+      "gross_revenue": 5220,
+      "sub_revenue": 2420,
+      "ppv_revenue": 1960,
+      "tips_revenue": 840,
+      "new_subs": 18,
+      "expired_subs": 26,
+      "active_subs": 242,
+      "rebill_count": 88,
+      "rebill_attempts": 122,
+      "ppv_sent": 240,
+      "ppv_purchased": 46,
+      "prev_revenue": 5640
+    }
+  ],
+
+  "revenue_weekly": [
+    { "week": "Wk 1", "Aria": 11200, "Nova": 8800,  "Jade": 7200, "Skye": 5900, "Luna": 3800 },
+    { "week": "Wk 2", "Aria": 12400, "Nova": 9600,  "Jade": 8100, "Skye": 6200, "Luna": 4100 },
+    { "week": "Wk 3", "Aria": 13100, "Nova": 10400, "Jade": 8800, "Skye": 6800, "Luna": 4600 },
+    { "week": "Wk 4", "Aria": 14820, "Nova": 11240, "Jade": 9660, "Skye": 7380, "Luna": 5220 }
+  ],
+
+  "chatters": [
+    { "id": "cht_001", "name": "Jordan", "status": "active", "shift": "evening",   "timezone": "EST", "pay_type": "revenue_share", "pay_value": 8 },
+    { "id": "cht_002", "name": "Casey",  "status": "active", "shift": "afternoon", "timezone": "PST", "pay_type": "revenue_share", "pay_value": 8 },
+    { "id": "cht_003", "name": "Morgan", "status": "active", "shift": "morning",   "timezone": "EST", "pay_type": "revenue_share", "pay_value": 7 },
+    { "id": "cht_004", "name": "Riley",  "status": "active", "shift": "overnight", "timezone": "CST", "pay_type": "flat",          "pay_value": 18 },
+    { "id": "cht_005", "name": "Avery",  "status": "active", "shift": "afternoon", "timezone": "MST", "pay_type": "revenue_share", "pay_value": 7 }
+  ],
+
+  "chatter_sessions": [
+    { "chatter_id": "cht_001", "hours": 42, "revenue": 6804, "msgs_sent": 1480, "msgs_recv": 1320, "ppv_sent": 380, "ppv_opened": 296, "ppv_purchased": 142, "new_spenders": 58, "upsells": 64 },
+    { "chatter_id": "cht_002", "hours": 40, "revenue": 5920, "msgs_sent": 1280, "msgs_recv": 1140, "ppv_sent": 340, "ppv_opened": 258, "ppv_purchased": 118, "new_spenders": 48, "upsells": 58 },
+    { "chatter_id": "cht_003", "hours": 40, "revenue": 4840, "msgs_sent": 1060, "msgs_recv": 940,  "ppv_sent": 280, "ppv_opened": 198, "ppv_purchased": 82,  "new_spenders": 36, "upsells": 44 },
+    { "chatter_id": "cht_004", "hours": 40, "revenue": 3920, "msgs_sent": 860,  "msgs_recv": 740,  "ppv_sent": 220, "ppv_opened": 148, "ppv_purchased": 58,  "new_spenders": 24, "upsells": 31 },
+    { "chatter_id": "cht_005", "hours": 40, "revenue": 2960, "msgs_sent": 680,  "msgs_recv": 560,  "ppv_sent": 168, "ppv_opened": 102, "ppv_purchased": 38,  "new_spenders": 16, "upsells": 18 }
+  ],
+
+  "chatter_weekly": [
+    { "chatter_id": "cht_001", "week": "Wk 1", "rph": 134 },
+    { "chatter_id": "cht_001", "week": "Wk 2", "rph": 148 },
+    { "chatter_id": "cht_001", "week": "Wk 3", "rph": 155 },
+    { "chatter_id": "cht_001", "week": "Wk 4", "rph": 162 },
+    { "chatter_id": "cht_002", "week": "Wk 1", "rph": 122 },
+    { "chatter_id": "cht_002", "week": "Wk 2", "rph": 138 },
+    { "chatter_id": "cht_002", "week": "Wk 3", "rph": 144 },
+    { "chatter_id": "cht_002", "week": "Wk 4", "rph": 148 },
+    { "chatter_id": "cht_003", "week": "Wk 1", "rph": 118 },
+    { "chatter_id": "cht_003", "week": "Wk 2", "rph": 124 },
+    { "chatter_id": "cht_003", "week": "Wk 3", "rph": 119 },
+    { "chatter_id": "cht_003", "week": "Wk 4", "rph": 121 },
+    { "chatter_id": "cht_004", "week": "Wk 1", "rph": 104 },
+    { "chatter_id": "cht_004", "week": "Wk 2", "rph": 112 },
+    { "chatter_id": "cht_004", "week": "Wk 3", "rph": 102 },
+    { "chatter_id": "cht_004", "week": "Wk 4", "rph": 98  },
+    { "chatter_id": "cht_005", "week": "Wk 1", "rph": 88  },
+    { "chatter_id": "cht_005", "week": "Wk 2", "rph": 82  },
+    { "chatter_id": "cht_005", "week": "Wk 3", "rph": 79  },
+    { "chatter_id": "cht_005", "week": "Wk 4", "rph": 74  }
+  ],
+
+  "traffic_logs": [
+    { "id": "t01", "platform": "TikTok",    "handle": "@aria_fit",      "model_id": "mdl_001", "clicks": 12840, "visits": 7420, "new_subs": 184, "revenue": 9660,  "ad_spend": 300 },
+    { "id": "t02", "platform": "TikTok",    "handle": "@jade.cosplay",  "model_id": "mdl_003", "clicks": 5240,  "visits": 3180, "new_subs": 72,  "revenue": 3960,  "ad_spend": 0   },
+    { "id": "t03", "platform": "Instagram", "handle": "@aria.fitness",  "model_id": "mdl_001", "clicks": 8920,  "visits": 5210, "new_subs": 132, "revenue": 7040,  "ad_spend": 0   },
+    { "id": "t04", "platform": "Instagram", "handle": "@nova_life",     "model_id": "mdl_002", "clicks": 3840,  "visits": 2260, "new_subs": 48,  "revenue": 2880,  "ad_spend": 150 },
+    { "id": "t05", "platform": "Reddit",    "handle": "u/nova_life",    "model_id": "mdl_002", "clicks": 4380,  "visits": 3120, "new_subs": 68,  "revenue": 3820,  "ad_spend": 0   },
+    { "id": "t06", "platform": "Reddit",    "handle": "u/jade_cos",     "model_id": "mdl_003", "clicks": 2180,  "visits": 1640, "new_subs": 38,  "revenue": 2140,  "ad_spend": 0   },
+    { "id": "t07", "platform": "Twitter/X", "handle": "@jade_cosplay",  "model_id": "mdl_003", "clicks": 2500,  "visits": 1640, "new_subs": 28,  "revenue": 1480,  "ad_spend": 0   },
+    { "id": "t08", "platform": "YouTube",   "handle": "AriaFitLife",    "model_id": "mdl_001", "clicks": 1920,  "visits": 1480, "new_subs": 44,  "revenue": 2640,  "ad_spend": 0   }
+  ],
+
+  "traffic_weekly": [
+    { "platform": "TikTok",    "week": "Wk 1", "clicks": 13200, "new_subs": 182, "revenue": 9460  },
+    { "platform": "TikTok",    "week": "Wk 2", "clicks": 14600, "new_subs": 196, "revenue": 10220 },
+    { "platform": "TikTok",    "week": "Wk 3", "clicks": 16200, "new_subs": 218, "revenue": 11340 },
+    { "platform": "TikTok",    "week": "Wk 4", "clicks": 18080, "new_subs": 256, "revenue": 13620 },
+    { "platform": "Instagram", "week": "Wk 1", "clicks": 10800, "new_subs": 148, "revenue": 7840  },
+    { "platform": "Instagram", "week": "Wk 2", "clicks": 11200, "new_subs": 162, "revenue": 8660  },
+    { "platform": "Instagram", "week": "Wk 3", "clicks": 12100, "new_subs": 174, "revenue": 9240  },
+    { "platform": "Instagram", "week": "Wk 4", "clicks": 12760, "new_subs": 180, "revenue": 9920  },
+    { "platform": "Reddit",    "week": "Wk 1", "clicks": 5800,  "new_subs": 88,  "revenue": 4940  },
+    { "platform": "Reddit",    "week": "Wk 2", "clicks": 5400,  "new_subs": 82,  "revenue": 4600  },
+    { "platform": "Reddit",    "week": "Wk 3", "clicks": 6100,  "new_subs": 98,  "revenue": 5480  },
+    { "platform": "Reddit",    "week": "Wk 4", "clicks": 6560,  "new_subs": 106, "revenue": 5960  },
+    { "platform": "Twitter/X", "week": "Wk 1", "clicks": 2800,  "new_subs": 34,  "revenue": 1800  },
+    { "platform": "Twitter/X", "week": "Wk 2", "clicks": 2600,  "new_subs": 30,  "revenue": 1580  },
+    { "platform": "Twitter/X", "week": "Wk 3", "clicks": 2400,  "new_subs": 26,  "revenue": 1380  },
+    { "platform": "Twitter/X", "week": "Wk 4", "clicks": 2500,  "new_subs": 28,  "revenue": 1480  },
+    { "platform": "YouTube",   "week": "Wk 1", "clicks": 1200,  "new_subs": 28,  "revenue": 1680  },
+    { "platform": "YouTube",   "week": "Wk 2", "clicks": 1440,  "new_subs": 34,  "revenue": 2040  },
+    { "platform": "YouTube",   "week": "Wk 3", "clicks": 1680,  "new_subs": 40,  "revenue": 2400  },
+    { "platform": "YouTube",   "week": "Wk 4", "clicks": 1920,  "new_subs": 44,  "revenue": 2640  }
+  ],
+
+  "outreach_logs": [
+    { "id": "o01", "chatter_id": "cht_001", "platform": "Instagram", "type": "fan_recycling",   "dms": 820, "replies": 280, "leads": 124, "closes": 64, "revenue": 2316 },
+    { "id": "o02", "chatter_id": "cht_002", "platform": "Instagram", "type": "expired_winback", "dms": 740, "replies": 232, "leads": 97,  "closes": 46, "revenue": 1794 },
+    { "id": "o03", "chatter_id": "cht_003", "platform": "Twitter/X", "type": "cold",            "dms": 960, "replies": 238, "leads": 86,  "closes": 38, "revenue": 1482 },
+    { "id": "o04", "chatter_id": "cht_004", "platform": "Reddit",    "type": "cold",            "dms": 840, "replies": 190, "leads": 64,  "closes": 28, "revenue": 1092 },
+    { "id": "o05", "chatter_id": "cht_005", "platform": "TikTok",    "type": "cold",            "dms": 480, "replies": 95,  "leads": 27,  "closes": 8,  "revenue": 312  }
+  ]
+}
